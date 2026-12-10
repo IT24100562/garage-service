@@ -22,6 +22,29 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // MongoDB connection
+const mongodbUri = process.env.MONGODB_URI || '';
+const mongodbScheme = mongodbUri.startsWith('mongodb+srv://')
+  ? 'mongodb+srv://'
+  : mongodbUri.startsWith('mongodb://')
+    ? 'mongodb://'
+    : 'unknown';
+let mongodbHostname = null;
+
+if (mongodbScheme !== 'unknown') {
+  try {
+    mongodbHostname = new URL(mongodbUri).hostname || null;
+  } catch {
+    mongodbHostname = null;
+  }
+}
+
+console.info('MongoDB URI diagnostics', {
+  configured: Boolean(mongodbUri),
+  scheme: mongodbScheme,
+  hostnamePresent: Boolean(mongodbHostname),
+  hostname: mongodbHostname,
+});
+
 mongoose.connect(process.env.MONGODB_URI, {
   useNewUrlParser: true,
   useUnifiedTopology: true,
