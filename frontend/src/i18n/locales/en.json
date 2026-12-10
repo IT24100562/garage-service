@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Precision Engineering",
+    "title": "Expert Care for Your",
+    "titleHighlight": "Light Vehicle",
+    "description": "Wash, repair, paint, and more — meticulously executed exclusively for cars, SUVs, and vans in a clinical, precision-focused environment.",
+    "enquireWhatsApp": "Enquire via WhatsApp",
+    "callNow": "Call Now"
+  },
+  "trust": {
+    "reliability": {
+      "title": "Reliability Focused",
+      "description": "Engineered workflows that guarantee consistency and transparency for every service performed."
+    },
+    "expertise": {
+      "title": "Technical Expertise",
+      "description": "Our technicians are specialists in light vehicle architecture, ensuring surgical precision."
+    },
+    "cleanliness": {
+      "title": "Clinical Cleanliness",
+      "description": "A workspace as clean as an operating theater, reflecting our respect for your vehicle."
+    }
+  },
+  "services": {
+    "premiumWash": {
+      "title": "Premium Body Wash",
+      "description": "Multi-stage de-contamination and hand-dried finishing using neutral chemicals and filtered water.",
+
+      "badge": "Light Vehicle Only",
+      "cta": "Explore Service"
+    },
+    "fullCleaning": {
+      "title": "Interior Cleaning",
+      "description": "Deep interior cleaning with vacuum extraction, dashboard detailing, and odor neutralization.",
+      "badge": "Limited Scope"
+    },
+    "bodyWork": {
+      "title": "Tinkering & Body Work",
+      "description": "Structural restoration using precision alignment tools and artisan craftsmanship.",
+      "badge": "LV Only"
+    },
+    "paintRepair": {
+      "title": "Paint & Scratch Repair",
+      "description": "Expert color matching and advanced dust-free spray booth applications for a smooth and factory-fresh finish.",
+
+
+      "cta": "Book Restoration"
+    },
+    "tyreAirFilling": {
+      "title": "Tyre Air Filling",
+      "description": "Precision pressure check and nitrogen/air top-up for safer handling, better mileage, and tyre life extension.",
+      "badge": "Quick Essential"
+    },
+    "engineOilService": {
+      "title": "Engine Oil Change",
+      "description": "Premium oil replacement with filter check and lubrication points service for smoother and safer engine performance.",
+      "badge": "Engine Care"
+    },
+    "mechanicalWork": {
+      "title": "Mechanical Work",
+      "description": "Complete diagnostics, engine tune-ups, brake servicing, and suspension maintenance performed by certified technicians.",
+      "badge": "Workshop Essential"
+    },
+    "electricalWork": {
+      "title": "Wire & Electrical Work",
+      "description": "Battery diagnostics, wiring repairs, sensor troubleshooting, and lighting system restoration using precision tools.",
+      "badge": "Electrical Specialist"
+    }
+  },
+  "about": {
+    "title": "Engineering Trust Through Masterful Craftsmanship",
+    "yearsBadge": "15+",
+    "yearsTitle": "Years of Precision",
+    "yearsSubtitle": "Dedicated to the light vehicle ecosystem exclusively.",
+    "paragraph1": "Precision Atelier was founded on the principle that light vehicles—our daily companions—deserve the same level of technical respect as aviation engineering. Our team consists of brand-certified specialists who treat every car wash as a detailing project and every repair as a restoration.",
+    "paragraph2": "We purposefully limited our scope to cars, SUVs, and vans to ensure our tools, facilities, and expertise are perfectly tuned to the specific needs of light chassis and modern finishes.",
+    "badge": "Customer-First Philosophy"
+  },
+  "gallery": {
+    "title": "The Results of a Meticulous Process",
+    "viewFull": "View Full Gallery"
+  },
+  "cta": {
+    "title": "Ready for the Atelier Standard?",
+    "description": "Experience the difference of a technical approach to automotive maintenance. Exclusively for light vehicles.",
+    "schedule": "Schedule Appointment",
+    "emergency": "Emergency Breakdown"
+  },
+  "servicePage": {
+    "kicker": "Outcome Based Services",
+    "subtitle": "Every service includes a clear expected result, estimated turnaround, and direct booking access.",
+    "duration": "Estimated Time",
+    "startingFrom": "Starting From",
+    "outcomeTitle": "Expected Result",
+    "bookNow": "Book Now",
+    "callNow": "Call Now",
+    "bottomTitle": "Need a tailored service plan?",
+    "bottomDescription": "Tell us your vehicle condition and usage pattern. We will recommend the right service mix and timing.",
+    "durations": {
+      "wash": "60 - 90 mins",
+      "cleaning": "2 - 3 hrs",
+      "body": "1 - 3 days",
+      "paint": "2 - 4 days",
+      "tyreAir": "15 - 25 mins",
+      "engineOil": "30 - 50 mins",
+      "mechanical": "3 - 6 hrs",
+      "electrical": "2 - 5 hrs"
+    },
+    "pricing": {
+      "wash": "LKR 6,000",
+      "cleaning": "LKR 12,000",
+      "body": "LKR 25,000",
+      "paint": "LKR 30,000",
+      "tyreAir": "LKR 1,000",
+      "engineOil": "LKR 7,500",
+      "mechanical": "LKR 15,000",
+      "electrical": "LKR 10,000"
+    },
+    "outcomes": {
+      "wash": "Glossy, streak-free body finish with protected paint surface.",
+      "cleaning": "Deep-cleaned cabin and refreshed exterior for daily comfort.",
+      "body": "Panel alignment and body integrity restored to near factory standards.",
+      "paint": "Uniform color blend and smooth clear-coat finish with reduced marks.",
+      "tyreAir": "Balanced tyre pressure for smoother drive, better fuel efficiency, and reduced uneven wear.",
+      "engineOil": "Cleaner lubrication cycle, reduced engine strain, and more stable day-to-day performance.",
+      "mechanical": "Stable engine response, safer braking, and improved drive smoothness.",
+      "electrical": "Reliable power distribution, corrected wiring faults, and safer operation."
+    }
+  },
+  "footer": {
+    "title": "JEGAN PRIME AUTO CARE",
+    "description": "Engineering trust in every service. The gold standard for light vehicle maintenance and restoration.",
+    "links": "Links",
+    "contact": "Contact",
+    "operations": "Operations",
+    "openingHours": "Monday to Sunday",
+    "schedule": "08.00 Am to 06.00 PM",
+    "closed": "",
+    "address": "Welevaththa road, Monaragala",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "copyright": "© 2026 JEGAN PRIME AUTO CARE. Services available for light vehicles only."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "We'd love to hear from you",
+    "name": "Your Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "subject": "Subject",
+    "message": "Your Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Thank you! We'll get back to you soon.",
+    "error": "Something went wrong. Please try again."
+  },
+  "appointment": {
+    "title": "Book an Appointment",
+    "customerName": "Your Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "vehicleType": "Vehicle Type",
+    "selectVehicleType": "Select Vehicle Type",
+    "car": "Car",
+    "suv": "SUV",
+    "van": "Van",
+    "vehicleModel": "Vehicle Model",
+    "service": "Service",
+    "selectService": "Select Service",
+    "appointmentDate": "Appointment Date",
+    "appointmentTime": "Appointment Time",
+    "notes": "Additional Notes (Optional)",
+    "submit": "Book Appointment",
+    "submitting": "Booking...",
+    "success": "Appointment booked successfully!",
+    "error": "Failed to book appointment. Please try again."
+  }
+}

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Precision Atelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#380d00",
+              "tertiary-fixed-dim": "#ffb59a",
+              "error-container": "#ffdad6",
+              "primary-container": "#0047ab",
+              "on-secondary": "#ffffff",
+              "error": "#ba1a1a",
+              "on-secondary-container": "#4a5980",
+              "secondary-container": "#c1d1ff",
+              "outline-variant": "#c3c6d5",
+              "on-error-container": "#93000a",
+              "surface-dim": "#d9dadc",
+              "on-tertiary-fixed-variant": "#802900",
+              "primary-fixed": "#dae2ff",
+              "on-secondary-fixed-variant": "#37466c",
+              "surface-variant": "#e2e2e4",
+              "on-primary-fixed-variant": "#00419e",
+              "on-error": "#ffffff",
+              "primary-fixed-dim": "#b1c5ff",
+              "tertiary": "#651f00",
+              "surface-bright": "#f9f9fb",
+              "tertiary-container": "#8b2e01",
+              "background": "#f9f9fb",
+              "on-tertiary": "#ffffff",
+              "inverse-on-surface": "#f0f0f2",
+              "secondary-fixed": "#dae2ff",
+              "on-primary-container": "#a5bdff",
+              "inverse-primary": "#b1c5ff",
+              "primary": "#00327d",
+              "surface-container": "#eeeef0",
+              "surface": "#f9f9fb",
+              "on-secondary-fixed": "#081a3e",
+              "outline": "#737784",
+              "surface-container-high": "#e8e8ea",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#ffaa8a",
+              "secondary": "#4e5e85",
+              "surface-container-highest": "#e2e2e4",
+              "surface-container-low": "#f3f3f5",
+              "inverse-surface": "#2f3132",
+              "surface-tint": "#2559bd",
+              "on-surface": "#1a1c1d",
+              "secondary-fixed-dim": "#b6c6f3",
+              "on-surface-variant": "#434653",
+              "on-primary-fixed": "#001946",
+              "tertiary-fixed": "#ffdbcf",
+              "on-background": "#1a1c1d"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body { font-family: 'Inter', sans-serif; }
+      h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border-b border-slate-100/10 dark:border-slate-800/50 shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-extrabold tracking-tighter text-blue-800 dark:text-blue-300">
+                Precision Atelier
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-all duration-300" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-all duration-300" href="#">Services</a>
+<a class="text-blue-700 dark:text-blue-400 font-bold border-b-2 border-blue-700 dark:border-blue-400 pb-1 transition-all duration-300" href="#">About</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-all duration-300" href="#">Gallery</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-all duration-300" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-blue-700 dark:text-blue-400 active:scale-95 transition-transform" data-icon="phone">phone</button>
+<button class="material-symbols-outlined text-blue-700 dark:text-blue-400 active:scale-95 transition-transform" data-icon="chat">chat</button>
+</div>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Section 1: Our Story (Bento Style Hero) -->
+<section class="max-w-7xl mx-auto px-6 py-12 md:py-24">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
+<div class="md:col-span-7 flex flex-col justify-center">
+<h1 class="text-display-lg text-5xl md:text-6xl font-extrabold tracking-tight text-on-surface mb-8">
+                        The Gold Standard of <span class="text-primary">Engine Care</span>
+</h1>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8 max-w-2xl">
+                        Founded on the principles of Swiss-watch precision, Precision Atelier was born from a desire to redefine automotive maintenance. We don't just fix cars; we engineer peace of mind for light vehicle owners who demand excellence. Our commitment to high-quality care is woven into every diagnostic report and every bolt tightened.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<div class="bg-surface-container-low px-6 py-4 rounded-xl">
+<span class="block text-2xl font-bold text-primary">15+</span>
+<span class="text-sm text-on-surface-variant">Years of Mastery</span>
+</div>
+<div class="bg-surface-container-low px-6 py-4 rounded-xl">
+<span class="block text-2xl font-bold text-primary">10k+</span>
+<span class="text-sm text-on-surface-variant">Vehicles Serviced</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-5 relative min-h-[400px] rounded-xl overflow-hidden shadow-2xl">
+<img alt="Precision Atelier Workshop" class="absolute inset-0 w-full h-full object-cover" data-alt="Ultra-clean modern automotive workshop with bright clinical lighting and white floors featuring a luxury vehicle on a hydraulic lift" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFpsBuX-h-NEjbNovkwgPKgVeACctGMHDfN3PDTUSgQ41J8Q9MeZi_jkc8YM-l_yoVhH4DLhTfLTvGQV2QCURZDHaoy31v1I8XqFFUrOZhcLUSwmEfHdZbMNfFtZeI44WgtInOOjkJnwzXChLb2POn6nwkVPOxXBItXvsWTGy6etm9OgLwBGliNaCGBiQtdgNw9PWGSX8LYaiv55hmrOj2LaLexNYJvZARd7JX7iHo1rNJXMlTIg3sXu-2Aa2GFnoJuc5ZEslqMqSD"/>
+</div>
+</div>
+</section>
+<!-- Section 2: Our Team (The Technical Voice) -->
+<section class="bg-surface-container-low py-24">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="text-4xl font-bold tracking-tight mb-4">Precision Engineering Team</h2>
+<p class="text-on-surface-variant">Our technicians are more than mechanics; they are diagnostic specialists trained in the complex architecture of modern light vehicles.</p>
+</div>
+<div class="h-[2px] flex-grow bg-outline-variant/20 mx-8 hidden md:block"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Specialist 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-outline-variant/10">
+<div class="w-16 h-16 bg-primary-container/10 text-primary rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="settings_suggest">settings_suggest</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Mechanical Mastery</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Specializing in engine reconstruction and precision tuning for optimal fuel efficiency and performance in light passenger cars.</p>
+</div>
+<!-- Specialist 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-outline-variant/10">
+<div class="w-16 h-16 bg-primary-container/10 text-primary rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="bolt">bolt</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Electrical Systems</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Certified diagnostic experts for complex ECU mapping, sensor calibration, and modern hybrid electrical architectures.</p>
+</div>
+<!-- Specialist 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-outline-variant/10">
+<div class="w-16 h-16 bg-primary-container/10 text-primary rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="format_paint">format_paint</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Advanced Bodywork</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Specialists in structural integrity and high-finish body repair, ensuring factory-standard aesthetics and safety.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Our Mission (Asymmetric Layout) -->
+<section class="py-24 overflow-hidden">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="lg:w-1/2 relative">
+<div class="absolute -top-12 -left-12 w-64 h-64 bg-primary-container/5 rounded-full blur-3xl"></div>
+<img alt="Mission Image" class="rounded-xl shadow-2xl relative z-10 w-full object-cover aspect-[4/3]" data-alt="Close up of a mechanic's hands wearing clean nitrile gloves holding a high-precision digital torque wrench in a pristine environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCsy6g7r9g0iUTB4At8XvrnNLMphphpAJqmFq839TMEwTrLyi2Tj5aF8kM1tcuMBvO8w864dJyZAFWXSGUyKI9u1duF8GTYpM3iO43I_pZPcFXZTKBav-ChQl3imouk0CE3uXfZ4py_Z_mQjqGVXO-7ZDht_9LO_U9TpaCPjwnp8znXRuDLFvm_ZAGLmlIJVjsMKe-ghY8KprY15UlRm0wAmzcP_FLd5f3ASxMI1FvM1ncZGu83mxATEFSDT6UyWh4TERyS1KHA286"/>
+</div>
+<div class="lg:w-1/2">
+<span class="text-primary font-bold tracking-widest text-xs uppercase mb-4 block">The Mission</span>
+<h2 class="text-4xl font-extrabold tracking-tight mb-8">Delivering Reliability with Surgical Cleanliness</h2>
+<div class="space-y-8">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+<div>
+<h4 class="font-bold mb-1">Local Integrity</h4>
+<p class="text-sm text-on-surface-variant">Serving our community with transparent pricing and ethical diagnostic practices.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="cleaning_services">cleaning_services</span>
+<div>
+<h4 class="font-bold mb-1">Pristine Standards</h4>
+<p class="text-sm text-on-surface-variant">A workshop so clean you could conduct surgery in it. Clean space, clear mind, precise work.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="verified_user">verified_user</span>
+<div>
+<h4 class="font-bold mb-1">Certified Safety</h4>
+<p class="text-sm text-on-surface-variant">Every vehicle leaves with a comprehensive 50-point safety and performance certification.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Customer Testimonials (Glassmorphism Cards) -->
+<section class="bg-surface py-24">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold mb-4">Voices of Trust</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">Hear from the owners of cars and SUVs who trust Precision Atelier with their vehicle's longevity.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-surface-container-lowest/80 backdrop-blur-xl p-8 rounded-xl border border-outline-variant/20 shadow-sm relative">
+<span class="material-symbols-outlined text-primary-container/20 text-6xl absolute top-4 right-4" data-icon="format_quote">format_quote</span>
+<div class="flex gap-1 text-tertiary mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface mb-6 leading-relaxed">"The level of detail in their engine diagnostic report was staggering. I've never seen a garage operate with such surgical precision."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Marcus Chen" class="w-full h-full object-cover" data-alt="Professional man in a business suit with a friendly smile, headshot on a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQLHdsBjBz-4AbcoHHcULZFC-dcNcfE3Ka-0cCxyiG0JF1FtPkIyT_yIESy4qgzPk8_EvPuAzy9HZT1aUPan94Zkb5Tkugl8bfUAkhNRyh83D1sg2_0nojbj3HsE9ZRREKalZlUaM4g2DARBWvHG4nzlMPeNDT7DbKdq7QvKhu-Yk5NFWkMxeLJXPPdlRpVTFC88dSk8Niz0Yc1T84dmfFotTzB5BHGI5F9MPvabEIdpxV0mqj7rR0bUw1q_l1h1csWsBrgMqfPWZ5"/>
+</div>
+<div>
+<p class="text-sm font-bold">Marcus Chen</p>
+<p class="text-xs text-on-surface-variant">Audi Q7 Owner</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface-container-lowest/80 backdrop-blur-xl p-8 rounded-xl border border-outline-variant/20 shadow-sm relative">
+<span class="material-symbols-outlined text-primary-container/20 text-6xl absolute top-4 right-4" data-icon="format_quote">format_quote</span>
+<div class="flex gap-1 text-tertiary mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface mb-6 leading-relaxed">"Transparent, clean, and professional. They explained every part of the electrical repair process without the typical garage jargon."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Sarah Jenkins" class="w-full h-full object-cover" data-alt="Successful woman looking confident, soft warm natural lighting, professional headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtvESTTgs0CvGTexI5C_R0H6PIboZvYMllWlyDgYEsZvfTS3jDFCw_tBdlTzzP4VdvlzTu2tB0Os6g46iRErI6BSxt4Gzq2gc6raHJHcGbHMLN3LiAbmKIEI0x66g3OZC0IcTNwf_mqKjefzztLPn7-zBxG55Mnw9TYb7XJeQrw8yR6NHs7Lwf3d_7-Bz-3RLMpltAFMIdWVhoiRXaQP3CPhiYlY7RLO_01YzZyVRrHMkP62VCeStw4H01FQE7lWpnXYkVi3PjufiJ"/>
+</div>
+<div>
+<p class="text-sm font-bold">Sarah Jenkins</p>
+<p class="text-xs text-on-surface-variant">Tesla Model 3 Owner</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface-container-lowest/80 backdrop-blur-xl p-8 rounded-xl border border-outline-variant/20 shadow-sm relative">
+<span class="material-symbols-outlined text-primary-container/20 text-6xl absolute top-4 right-4" data-icon="format_quote">format_quote</span>
+<div class="flex gap-1 text-tertiary mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface mb-6 leading-relaxed">"Best bodywork experience I've had. The paint matching is perfect—my SUV looks like it just rolled off the showroom floor."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="David Omondi" class="w-full h-full object-cover" data-alt="Middle-aged man with short hair and a warm expression, professional profile picture on blurred urban background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXgphWkWR9GRj5FnPsXMOEtL14EvYF-EhCFsG9_GlmeqgyFmbHT_XpKRk0IEBvgMig5mpcqtW4YNoHECyVH59R1JDABZ3eHu7CyQGp43kndMoOKxJk1dEKS5ZEFXhB8kp7zdDB44xRaZsoD-dKnMgS0ldqP5Xgq9JiJQc0W4DHPxlaRS26RhKdl0eh4ZYknvZM7F7MC8vfbCpyu4toia-RZT_XyekflbUM4jXbwp-dknmGAPmWc9EDm7U92CNBKKsCEJ6bl2Ob24GE"/>
+</div>
+<div>
+<p class="text-sm font-bold">David Omondi</p>
+<p class="text-xs text-on-surface-variant">Toyota Land Cruiser Owner</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-20 bg-slate-50 dark:bg-slate-950">
+<div class="bg-slate-100 dark:bg-slate-900 h-px w-full mb-16"></div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto">
+<div class="space-y-4">
+<div class="text-lg font-black text-slate-900 dark:text-white">Precision Atelier</div>
+<p class="text-sm text-slate-500 dark:text-slate-400">The Gold Standard of Engine Care. Craftsmanship meet technology.</p>
+<div class="flex space-x-4">
+<span class="material-symbols-outlined text-slate-400 hover:text-blue-700 transition-colors cursor-pointer" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-blue-700 transition-colors cursor-pointer" data-icon="instagram">camera_alt</span>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-slate-900 dark:text-white">Navigation</h4>
+<ul class="space-y-2 text-sm">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">Home</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">Services</a></li>
+<li><a class="text-blue-700 dark:text-blue-400 font-semibold" href="#">About</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">Gallery</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-slate-900 dark:text-white">Connect</h4>
+<ul class="space-y-2 text-sm">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">WhatsApp</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">Phone</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">Contact</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">Address</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-slate-900 dark:text-white">Hours</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400">Mon - Fri: 8:00 AM - 6:00 PM</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Saturday: 9:00 AM - 2:00 PM</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Sunday: Closed</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-100 dark:border-slate-900">
+<p class="text-xs text-slate-400 dark:text-slate-500">© 2024 Precision Atelier. Services available for light vehicles only.</p>
+</div>
+</footer>
+</body></html>
