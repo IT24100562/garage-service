@@ -1,10 +1,10 @@
-import serviceRoutes from '../routes/serviceRoutes.js';
-import appointmentRoutes from '../routes/appointmentRoutes.js';
-import contactRoutes from '../routes/contactRoutes.js';
-import express from 'express';
-import mongoose from 'mongoose';
-import cors from 'cors';
-import dotenv from 'dotenv';
+const express = require('express');
+const mongoose = require('mongoose');
+const cors = require('cors');
+const dotenv = require('dotenv');
+const serviceRoutes = require('../routes/serviceRoutes');
+const appointmentRoutes = require('../routes/appointmentRoutes');
+const contactRoutes = require('../routes/contactRoutes');
 
 // Load environment variables
 dotenv.config();
@@ -39,4 +39,4 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'OK', message: 'Server is running' });
 });
 
-export default app;
+module.exports = app;

@@ -1,24 +1,11 @@
-import dotenv from 'dotenv';
-import mongoose from 'mongoose';
-import app from './src/app.js';
+require('dotenv').config();
+const app = require('./src/app');
 
-dotenv.config();
-
-const PORT = process.env.PORT || 5000;
-
-// MongoDB Connection
-if (process.env.MONGODB_URI) {
-  mongoose.connect(process.env.MONGODB_URI)
-    .then(() => console.log('MongoDB connected successfully'))
-    .catch((err) => console.error('MongoDB connection error:', err));
-}
-
-// Start listening in local development
+const port = process.env.PORT || 5000;
 if (process.env.NODE_ENV !== 'production') {
-  app.listen(PORT, () => {
-    console.log(`Server is running on port ${PORT}`);
+  app.listen(port, () => {
+    console.log(`Server is running on port ${port}`);
   });
 }
 
-// Export app for Vercel serverless deployment
-export default app;
+module.exports = app;

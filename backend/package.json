@@ -1,7 +1,6 @@
 {
   "name": "auto-garage-backend",
   "version": "1.0.0",
-  "type": "module",
   "description": "Backend for Auto Garage Services",
   "main": "server.js",
   "scripts": {
